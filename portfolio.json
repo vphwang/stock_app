@@ -1,0 +1,20 @@
+[
+    {
+        "id": "204262f5-4e17-40df-af54-7aa6732d7960",
+        "sector": "Technology",
+        "stock_name": "AAPL",
+        "date": "2026-05-28",
+        "price": 175.5,
+        "quantity": 10.0,
+        "total_investment": 1755.0
+    },
+    {
+        "id": "238f7793-19e6-4c32-87db-b28111981ee2",
+        "sector": "Finance",
+        "stock_name": "JPM",
+        "date": "2026-05-28",
+        "price": 140.0,
+        "quantity": 5.0,
+        "total_investment": 700.0
+    }
+]
